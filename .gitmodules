@@ -1,0 +1,6 @@
+[submodule "locus/contracts/lib/forge-std"]
+	path = locus/contracts/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "locus/contracts/lib/openzeppelin-contracts"]
+	path = locus/contracts/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts

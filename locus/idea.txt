@@ -1,0 +1,110 @@
+🎯 LOCUS: THE ULTIMATE GEOSPATIAL GAMEFI HUB
+
+"Where the map is your playground and your location is the key."
+
+Locus is a high-energy, location-based super-app designed for the next generation of hunters. It bridges the gap between the physical world and digital assets through geofenced gameplay and sudden-death social competitions.
+
+⚡ THE CORE EXPERIENCE
+
+1. The Treasure Hunt (Local Loot)
+
+The Concept: Real-world geofencing meets NFT minting.
+
+How it Works: * The app scans your district for active "Loot Nodes."
+
+Treasures are categorized by rarity: Mythic, Epic, and Rare.
+
+The Rule: You must be within a 50m radius of the node to unlock the "MINT" action.
+
+Once in range, the node switches from Locked to Ready, allowing an on-chain claim.
+
+2. Arcade: Fastest Finger First (FFF)
+
+The Concept: A global, sudden-death reaction tournament.
+
+The Gameplay: * Users join a "Global Queue" for a specific prize pool (e.g., 0.5 SOL).
+
+After a randomized delay (2–6 seconds), the UI triggers a high-contrast visual flash.
+
+The Rule: The first 5 hunters to tap the trigger win a split of the pool.
+
+Logic: Uses high-precision timestamps (Date.now()) to calculate reaction times in milliseconds.
+
+3. Arcade: Chain Reaction
+
+The Concept: A location-based transaction relay (Pass the Torch).
+
+The Gameplay: * A "Pot" of rewards is initiated at a specific location.
+
+The holder must "pass" the transaction to the next nearest hunter within a 30-second window.
+
+The Rule: If you fail to pass it or move out of the relay zone, the transaction "breaks," and the pot is slashed or awarded to the last successful holder.
+
+Winner Takes All: It is a game of proximity and speed.
+
+👤 IDENTITY & THE VAULT
+
+Hunter Profile
+
+Leveling System: Users gain XP based on distance traveled and successful hunts.
+
+Hunter Rank: Global leaderboard positioning (e.g., Rank #4 - GOAT).
+
+Achievements: Specific badges like "ETHIndia Winner" or "Bhopal Hub Leader" are displayed as verifiable credentials.
+
+Integrated Vault
+
+Consolidated View: No more separate tabs for wallet and profile.
+
+On-Chain Assets: Displays your NFTs, $LOCUS tokens, and SOL balance in a unified Neo-Brutalist card interface.
+
+🎨 DESIGN PHILOSOPHY: RETRO-STRIKE
+
+Aesthetic: Neo-Brutalism meets 90s Retro.
+
+Visual Language: * Heavy Borders: 4px black strokes on all interactive elements.
+
+Offset Shadows: Thick 8px black shadows to simulate physical depth.
+
+Liquid Dock: A floating navigation bar that responds to touch with vertical translations.
+
+Color Palette:
+
+#F0F4F8: Clean Slate (Background)
+
+#FF6B35: Energy Orange (Action)
+
+#4361EE: Royal Indigo (Premium)
+
+#00F5D4: Neon Mint (Success)
+
+🛠 TECHNICAL STACK & RULES
+
+Frontend
+
+Framework: React / React Native (Expo).
+
+Styling: Tailwind CSS / NativeWind.
+
+Icons: Lucide-React for clean, consistent symbolism.
+
+Game Rules (The "Brain")
+
+Anti-Spoofing: All location claims must be validated against a server-side timestamp and device GPS telemetry.
+
+Wallet Lock: Users must be connected to a wallet to initiate any "Mint" or "Arcade" event.
+
+The Burn: Failed Chain Reactions result in a 10% burn of the pot to keep the $LOCUS economy deflationary.
+
+🚀 ROADMAP
+
+Phase 1: Local Hunt MVP (Bhopal District Testnet).
+
+Phase 2: Global Arcade Launch (Fastest Finger First).
+
+Phase 3: Social Squads (Team-based location takeovers).
+
+
+
+idea.txt
+ui.tsx
